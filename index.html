@@ -288,6 +288,11 @@ function seedStarterContent(){
  const vlogPlan={id:'gpm-plan-lapiz-broadcast-day-vlog',title:'방송 있는 날, 자핑의 하루 관리 루틴 브이로그 × 라피스센시블레',kind:'일상 브이로그',goal:'브랜드 인지도',hook:'“오늘 방송 있는 날이라 아침부터 퇴근까지 따라와 봐요.”',script:'[0–3초 오프닝] 방송 가기 전 집에서 준비하는 빠른 몽타주. 오늘의 착장과 라피스센시블레 안경을 먼저 착용해 얼굴 중심으로 보여준다.\n[3–12초 / 집] 기상·세안·팩·헤어/메이크업 준비. 락토와 핑크자 제품은 실제 섭취/사용하는 경우에만 제품명과 1회 섭취량을 정확히 보여준다. 붓기차도 음료로 자연스럽게 등장시키되 붓기 제거·체중감량 효능처럼 단정하지 않는다.\n[12–20초 / 이동] 차 안에서 오늘 일정 토크, 텀블러의 붓기차 한 모금, 다리 마사지기 사용 장면. 차량이 정차한 상태에서 안전하게 촬영하고 운전 중 마사지기 조작·촬영은 하지 않는다.\n[20–30초 / 메이크업] 방송국 도착, 메이크업 전후 컷, 완성된 헤어·메이크업과 라피스 안경 착용 컷. 안경 정면/측면/얼굴형에 따른 분위기 변화, 안경을 벗고 썼을 때의 스타일 비교를 담는다.\n[30–42초 / 방송 현장] 대기실, 스태프와 인사, 촬영 준비, 방송 직전의 짧은 긴장감, 실제 업무 장면. 촬영 허가·출연자 초상권·방송사 보안 확인 후 촬영.\n[42–52초 / 귀가] 퇴근길 오늘 하루 소감, 집 도착 후 안경 벗기, 클렌징과 스킨케어/팩으로 마무리. 아침 루틴과 밤 루틴을 짝지어 하루의 시작과 끝을 완성한다.\n[엔딩] “오늘 하루 같이 다녀오셨습니다.” 제품별 상세 설명과 공구 조건은 본편에 과하게 넣지 않고 별도 고정 댓글/후속 안경 소개 릴스로 연결.\n[촬영 유의] 락토·핑크자·붓기차의 정확한 제품 정체/분류·표시사항을 확인하기 전 기능성·감량·붓기 개선 표현 금지. 팩은 제품 사용법과 권장시간 준수. 루틴을 건강 효과의 인과관계로 표현하지 않는다. 공구/협찬 등 경제적 이해관계 표시.'};
  if(!Array.isArray(db.plans))db.plans=[];
  if(!db.plans.some(x=>x.id===vlogPlan.id)){db.plans.unshift(vlogPlan);changed=true;}
+
+ starter.push(
+  {id:'gpm-eyewear-lapiz-short-20260818',title:'라피스센시블레 숏폼 | 이거 하려고 모델했나 싶어 · 광희',region:'국내',platform:'YouTube Shorts',url:'https://www.youtube.com/watch?v=H88b693dkig',note:'솔로몬코드 할인광 라피스 캠페인 영상. 2026.08.18 공개. 광희의 상황극/리액션을 이용한 엔터테인먼트형 제품 노출. 영상 설명에 라피스센시블레와 제품 라인업·당시 프로모션이 명시됨. 과거 프로모션 가격은 현재 공구가로 사용하지 말 것.'},
+  {id:'gpm-eyewear-lapiz-short-20260813',title:'라피스센시블레 숏폼 | 요즘 성수 외모 커트라인 · 광희',region:'국내',platform:'YouTube Shorts',url:'https://www.youtube.com/watch?v=aTInWECBlwQ',note:'솔로몬코드 할인광 라피스 캠페인 영상. 2026.08.13 공개. 성수/패션 맥락의 짧은 후킹으로 안경을 노출하는 방식. 영상 설명에 #라피스센시블레 및 제품 라인업이 명시됨. 당시 프로모션 정보는 종료된 캠페인 기록.'}
+ );
  // Merge references added late in starter.push(), including the NOCTI mask.
  starter.splice(0,starter.length,...starter.filter(x=>!isWitcleRecord(x)&&isSafeUrl(x.url)));
  const existingRefIds=new Set((Array.isArray(db.refs)?db.refs:[]).map(x=>x.id));
@@ -307,7 +312,8 @@ function seedStarterContent(){
  const refsAfter=Array.isArray(db.refs)?db.refs:[];
  const plansAfter=Array.isArray(db.plans)?db.plans:[];
  const tasksAfter=Array.isArray(db.tasks)?db.tasks:[];
- const refsFiltered=refsAfter.filter(x=>!isWitcleRecord(x)&&isSafeUrl(x.url));
+ const userEyewearRefs=new Set(['gpm-eyewear-user-reel-01','gpm-eyewear-user-reel-02','gpm-eyewear-user-reel-03','gpm-eyewear-user-reel-04']);
+ const refsFiltered=refsAfter.filter(x=>!isWitcleRecord(x)&&!userEyewearRefs.has(x.id)&&isSafeUrl(x.url));
  const plansFiltered=plansAfter.filter(x=>!/witcle|윗클|세정티슈/i.test(JSON.stringify(x||{})));
  const tasksFiltered=tasksAfter.filter(x=>!/witcle|윗클|세정티슈/i.test(JSON.stringify(x||{})));
  if(refsFiltered.length!==refsAfter.length){db.refs=refsFiltered;changed=true}
