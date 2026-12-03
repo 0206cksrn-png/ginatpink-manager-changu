@@ -317,7 +317,7 @@ function saveCampaignGate(){
  db.campaign={classification:el('campaignClass').value,approval:el('campaignApproval').value,evidence:el('campaignEvidence').value,ad:el('campaignAd').value};
  save();el('campaignSaved').textContent='검토 정보 저장 완료 · 같은 계정으로 로그인한 기기와 동기화돼.';
 }
-;save();el('jySaved').textContent='개사 메모 저장 완료 · 공동 계정과 동기화돼.'}
+
 function render(){if(db.campaign){
  if(el('campaignClass'))el('campaignClass').value=db.campaign.classification||'';
  if(el('campaignApproval'))el('campaignApproval').value=db.campaign.approval||'';
