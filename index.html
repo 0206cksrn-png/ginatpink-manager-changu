@@ -1,30 +1,49 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f5f7fa"><title>GINATPINK MANAGER CHANGU</title><style>:root{color-scheme:light;--bg:#f5f7fa;--surface:#fff;--line:#e5e9f0;--ink:#202938;--muted:#697586;--accent:#526b8a;--accent2:#344b68;--soft:rgba(82,107,138,.09)}
-*{box-sizing:border-box}html{background:var(--bg);scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;letter-spacing:-.018em;min-height:100vh}
-.wrap{max-width:1120px;margin:auto;padding:30px 24px 72px}
-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:26px;padding:4px 0 20px;border-bottom:1px solid var(--line)}
-.brand{display:flex;align-items:center;gap:13px}.logo{background:#344b68;color:#fff;border-radius:10px;width:42px;height:42px;display:grid;place-items:center;font-family:Georgia,serif;font-size:21px;font-weight:700}
-.brand small{display:block;color:var(--muted);letter-spacing:.16em;font-size:9px;margin-bottom:5px}.brand b{font-size:13px;letter-spacing:.07em;font-weight:700}
-.pill,.tag{background:var(--soft);color:var(--accent2);border:1px solid #dce4ed;border-radius:6px;padding:7px 10px;font-size:10px;letter-spacing:.025em}
-.hero{position:relative;overflow:hidden;background:#eaf0f6;color:var(--ink);padding:34px 36px;border:1px solid #dce5ef;border-radius:14px;margin-bottom:16px;box-shadow:none}.hero:after{display:none}
-.hero small{color:var(--accent);letter-spacing:.18em;font-size:10px;font-weight:700}.hero h1{position:relative;z-index:1;font-family:inherit;font-weight:750;font-size:30px;line-height:1.4;letter-spacing:-.045em;margin:13px 0 10px}.hero p{position:relative;z-index:1;color:#596779;font-size:13px;line-height:1.8;max-width:620px}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0 22px}.stat,.panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:19px;box-shadow:0 2px 8px rgba(28,43,62,.035)}
-.stat span{font-size:10px;color:var(--muted);letter-spacing:.06em}.stat strong{display:block;font-family:inherit;font-size:28px;font-weight:750;color:var(--accent2);margin-top:8px}
-.tabs{display:flex;gap:5px;overflow:auto;margin:0 0 14px;padding:3px 0 10px;border-bottom:1px solid var(--line)}.tab,button{border:1px solid transparent;border-radius:7px;padding:11px 14px;font-weight:650;font-size:12px;cursor:pointer;transition:background .15s,border-color .15s,color .15s}
-.tab{background:transparent;color:#687486;white-space:nowrap}.tab:hover{color:var(--accent2);background:#eef2f7}.tab.active{background:#e8eef5;color:var(--accent2);border-color:#d6e0eb}
-.panel{margin-bottom:14px}.panel h2{font-family:inherit;font-size:17px;font-weight:750;letter-spacing:-.025em;margin:0 0 7px;color:#263548}.hint{font-size:11px;color:#778395;margin-bottom:16px;line-height:1.7}
-.field{margin-bottom:13px}.field label{display:block;font-size:10px;font-weight:700;margin-bottom:7px;color:#52647a;letter-spacing:.025em}
-.field input,.field textarea,.field select{width:100%;padding:12px 13px;border:1px solid #dce2ea;border-radius:7px;background:#fff;color:var(--ink);font:inherit;font-size:13px;outline:none;transition:border-color .15s,box-shadow .15s}
-.field input:focus,.field textarea:focus,.field select:focus{border-color:#8298b2;box-shadow:0 0 0 3px rgba(82,107,138,.1)}.field input::placeholder,.field textarea::placeholder{color:#a0a9b5}.field select{color-scheme:light}.field textarea{min-height:92px;resize:vertical;line-height:1.65}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}button{background:#f1f4f8;color:#43566e;border-color:#dce3eb}.primary{background:#405a78;color:#fff;border:1px solid #405a78;box-shadow:none}.primary:hover{background:#314966;transform:translateY(-1px)}button:disabled{opacity:.5;cursor:wait}
-.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}.item{border:1px solid var(--line);background:#fff;border-radius:10px;padding:16px;min-width:0;transition:border-color .15s,box-shadow .15s}.item:hover{border-color:#c6d2df;transform:none;box-shadow:0 3px 12px rgba(28,43,62,.045)}
-.item h3{font-size:14px;line-height:1.5;font-weight:700;margin:12px 0 7px;color:#263548}.item p{font-size:11px;line-height:1.75;color:#667386;white-space:pre-wrap;overflow-wrap:anywhere}.item a{font-size:11px;color:#405f82;text-decoration:none;border-bottom:1px solid #c5d2e0;overflow-wrap:anywhere}.item a:hover{color:#243d59}.item button{float:right;background:#fff;border-color:#dce3eb;color:#68788b;padding:7px 10px;font-size:10px}
-.videoBox{position:relative;width:100%;aspect-ratio:9/16;background:#edf1f5;border-radius:8px;overflow:hidden;margin:12px 0}.videoBox iframe{width:100%;height:100%;border:0}
-.empty{text-align:center;color:#8591a0;font-size:12px;padding:28px 16px;border:1px dashed #d5dde7;border-radius:9px;grid-column:1/-1}
-.row{display:flex;align-items:center;gap:12px;padding:14px 0;border-bottom:1px solid #edf0f4}.row:last-child{border-bottom:0}.row input[type=checkbox]{accent-color:#526b8a;width:16px;height:16px}.date{background:#eef2f7;border:1px solid #dce4ed;color:#405a78;border-radius:7px;padding:9px;text-align:center;font-size:10px;min-width:50px}.date b{display:block;font:22px Georgia,serif}.grow{flex:1;min-width:0}.row small{display:block;color:#8290a0;margin-top:5px;font-size:10px}.row button{padding:7px 10px;font-size:10px}
-.hidden{display:none!important}.foot{text-align:center;color:#929caa;font-size:9px;letter-spacing:.12em;margin-top:28px;padding-top:18px;border-top:1px solid var(--line)}
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090a0f"><title>GINATPINK MANAGER CHANGU</title><style>
+:root{color-scheme:dark;--bg:#090a0f;--surface:#15171e;--surface2:#1c1f28;--surface3:#242834;--line:rgba(255,255,255,.085);--ink:#f5f6fa;--muted:#9298a7;--accent:#8aaeff;--accent2:#b5cbff;--soft:rgba(138,174,255,.12);--blue:#3478f6;--blue2:#4c8dff}
+*{box-sizing:border-box}
+html{background:var(--bg);scroll-behavior:smooth;color-scheme:dark}
+body{margin:0;background:radial-gradient(ellipse at 50% -15%,rgba(67,94,151,.17),transparent 42%),var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Apple SD Gothic Neo","Noto Sans KR",sans-serif;letter-spacing:-.025em;min-height:100vh;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:auto;padding:28px 24px 72px}
+header{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px;padding:5px 0 19px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:12px}.logo{background:linear-gradient(145deg,#3d83ff,#2456c7);color:#fff;border-radius:13px;width:44px;height:44px;display:grid;place-items:center;font-family:Georgia,serif;font-size:21px;font-weight:700;box-shadow:0 5px 18px rgba(52,120,246,.25)}
+.brand small{display:block;color:#8993a8;letter-spacing:.15em;font-size:9px;margin-bottom:5px}.brand b{font-size:13px;letter-spacing:.065em;font-weight:750;color:#f6f7fb}
+.pill,.tag{background:var(--soft);color:var(--accent2);border:1px solid rgba(138,174,255,.18);border-radius:999px;padding:7px 11px;font-size:10px;letter-spacing:.025em}
+.hero{position:relative;overflow:hidden;background:linear-gradient(135deg,#1b263a 0%,#171c29 54%,#15171e 100%);color:var(--ink);padding:35px 36px;border:1px solid rgba(145,174,231,.16);border-radius:20px;margin-bottom:16px;box-shadow:inset 0 1px 0 rgba(255,255,255,.035)}
+.hero:after{content:"";position:absolute;width:270px;height:270px;right:-95px;top:-155px;border-radius:50%;background:rgba(74,126,224,.13);filter:blur(4px);pointer-events:none}
+.hero small{color:#9dbbfa;letter-spacing:.18em;font-size:10px;font-weight:750}
+.hero h1{position:relative;z-index:1;font-family:inherit;font-weight:780;font-size:30px;line-height:1.35;letter-spacing:-.05em;margin:13px 0 10px}
+.hero p{position:relative;z-index:1;color:#b0b9ca;font-size:13px;line-height:1.8;max-width:650px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0 22px}
+.stat,.panel{background:linear-gradient(155deg,rgba(27,30,39,.98),rgba(19,21,28,.98));border:1px solid var(--line);border-radius:17px;padding:19px;box-shadow:0 8px 26px rgba(0,0,0,.12),inset 0 1px 0 rgba(255,255,255,.025)}
+.stat span{font-size:10px;color:var(--muted);letter-spacing:.045em}.stat strong{display:block;font-family:inherit;font-size:28px;font-weight:760;color:#c3d5ff;margin-top:8px}
+.tabs{display:flex;gap:6px;overflow:auto;margin:0 0 14px;padding:4px 2px 11px;border-bottom:1px solid var(--line);scrollbar-width:none;-webkit-overflow-scrolling:touch}.tabs::-webkit-scrollbar{display:none}
+.tab,button{border:1px solid transparent;border-radius:11px;padding:11px 15px;font-weight:680;font-size:12px;cursor:pointer;transition:background .18s,border-color .18s,color .18s,transform .18s; -webkit-tap-highlight-color:transparent}
+.tab{background:transparent;color:#9299a9;white-space:nowrap}.tab:hover{color:#e4eaff;background:rgba(255,255,255,.045)}.tab.active{background:rgba(72,125,229,.18);color:#c4d7ff;border-color:rgba(120,162,245,.22);box-shadow:inset 0 1px 0 rgba(255,255,255,.04)}
+.panel{margin-bottom:14px}.panel h2{font-family:inherit;font-size:17px;font-weight:760;letter-spacing:-.03em;margin:0 0 7px;color:#f0f2f8}.hint{font-size:11px;color:#9299a8;margin-bottom:16px;line-height:1.75}
+.field{margin-bottom:13px}.field label{display:block;font-size:10px;font-weight:720;margin-bottom:7px;color:#aab6cc;letter-spacing:.025em}
+.field input,.field textarea,.field select{width:100%;padding:13px 14px;border:1px solid rgba(255,255,255,.10);border-radius:11px;background:#101219;color:#f3f5fb;font:inherit;font-size:13px;outline:none;transition:border-color .15s,box-shadow .15s,background .15s}
+.field input:focus,.field textarea:focus,.field select:focus{border-color:rgba(112,158,255,.72);box-shadow:0 0 0 3px rgba(67,126,244,.15);background:#121722}
+.field input::placeholder,.field textarea::placeholder{color:#687184}.field select{color-scheme:dark}.field textarea{min-height:92px;resize:vertical;line-height:1.7}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+button{background:#252a36;color:#dce4f5;border-color:rgba(255,255,255,.08)}button:hover{background:#303747;border-color:rgba(255,255,255,.14)}
+.primary{background:linear-gradient(180deg,#4388ff,#2868e6);color:#fff;border:1px solid rgba(125,171,255,.35);box-shadow:0 5px 16px rgba(35,102,224,.22)}.primary:hover{background:linear-gradient(180deg,#5795ff,#3476ef);transform:translateY(-1px)}
+button:disabled{opacity:.5;cursor:wait}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}.item{border:1px solid var(--line);background:linear-gradient(150deg,#1b1e27,#171920);border-radius:14px;padding:16px;min-width:0;transition:border-color .15s,box-shadow .15s}
+.item:hover{border-color:rgba(135,169,232,.25);transform:none;box-shadow:0 6px 18px rgba(0,0,0,.14)}
+.item h3{font-size:14px;line-height:1.5;font-weight:730;margin:12px 0 7px;color:#f0f2f8}.item p{font-size:11px;line-height:1.8;color:#a4abba;white-space:pre-wrap;overflow-wrap:anywhere}
+.item a{font-size:11px;color:#9bbcff;text-decoration:none;border-bottom:1px solid rgba(139,177,255,.35);overflow-wrap:anywhere}.item a:hover{color:#c5d8ff}
+.item button{float:right;background:#252a35;border-color:rgba(255,255,255,.09);color:#aeb8ca;padding:7px 10px;font-size:10px}
+.videoBox{position:relative;width:100%;aspect-ratio:9/16;background:#0c0e13;border-radius:12px;overflow:hidden;margin:12px 0}.videoBox iframe{width:100%;height:100%;border:0}
+.empty{text-align:center;color:#8992a4;font-size:12px;padding:28px 16px;border:1px dashed rgba(255,255,255,.15);border-radius:13px;grid-column:1/-1}
+.row{display:flex;align-items:center;gap:12px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.07)}.row:last-child{border-bottom:0}
+.row input[type=checkbox]{accent-color:#6f9eff;width:17px;height:17px}.date{background:#222a39;border:1px solid rgba(137,170,230,.15);color:#b9ceff;border-radius:10px;padding:9px;text-align:center;font-size:10px;min-width:50px}.date b{display:block;font:22px Georgia,serif}
+.grow{flex:1;min-width:0}.row small{display:block;color:#929bad;margin-top:5px;font-size:10px}.row button{padding:7px 10px;font-size:10px}
+.hidden{display:none!important}.foot{text-align:center;color:#70798b;font-size:9px;letter-spacing:.12em;margin-top:28px;padding-top:18px;border-top:1px solid var(--line)}
 #loginPanel{max-width:540px;margin:35px auto}#loginPanel .primary{min-width:120px}#loginMessage{margin:12px 0 0;overflow-wrap:anywhere}
-@media(max-width:640px){.wrap{padding:17px 13px 45px}.hero{padding:25px 21px;border-radius:12px}.hero h1{font-size:25px}.stats{gap:8px}.stat{padding:13px}.stat strong{font-size:24px}.stat span{font-size:9px}.cards,.two{grid-template-columns:1fr}.panel{padding:15px}.brand b{font-size:11px;letter-spacing:.04em}.pill{font-size:9px;padding:7px 9px}.tab{padding:10px 12px}}</style></head><body><main class="wrap">
+:focus-visible{outline:2px solid #75a4ff;outline-offset:3px}
+@media(max-width:640px){.wrap{padding:17px 13px 45px}.hero{padding:25px 21px;border-radius:17px}.hero h1{font-size:25px}.stats{gap:8px}.stat{padding:13px;border-radius:14px}.stat strong{font-size:23px}.stat span{font-size:9px}.cards,.two{grid-template-columns:1fr}.panel{padding:15px;border-radius:15px}.brand b{font-size:11px;letter-spacing:.04em}.pill{font-size:9px;padding:7px 9px}.tab{padding:10px 12px}.item{border-radius:13px}.tabs{margin-left:-2px;margin-right:-2px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+</style></head><body><main class="wrap">
 <header><div class="brand"><div class="logo">G</div><div><small>CREATOR WORKSPACE</small><b>GINATPINK MANAGER CHANGU</b></div></div><span class="pill" id="saveState">로그인 필요</span></header>
 <section class="panel" id="loginPanel"><h2>공동 작업 로그인</h2><div class="hint">네 휴대폰과 자이언트핑크 휴대폰에서 같은 계정으로 로그인해.</div><form id="loginForm"><div class="field"><label>이메일</label><input id="loginEmail" type="email" autocomplete="username" required placeholder="Supabase에 등록한 이메일"></div><div class="field"><label>비밀번호</label><input id="loginPassword" type="password" autocomplete="current-password" required placeholder="Supabase 계정 비밀번호"></div><button class="primary" type="submit">로그인</button></form><p id="loginMessage" class="hint" role="status"></p><button id="logoutButton" class="hidden" type="button">로그아웃</button></section>
 <div id="appContent" class="hidden"><section class="hero"><small>PLAN · CREATE · GROW</small><h1>골드 리치 크림 랩핑 마스크팩<br>콘텐츠 중심으로.</h1><p>녹티 골드 리치 크림 랩핑 마스크팩 공구 콘텐츠를 메인으로, 다이어트·생활 콘텐츠는 보조로 관리해.</p></section>
